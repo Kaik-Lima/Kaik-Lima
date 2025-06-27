@@ -1,6 +1,7 @@
 ### Olá! Seja bem vindo! 👋
 
 - 📚 Atualmente estudante em <strong>Bacharelado em Ciências de Dados</strong>
+- 👷🏻 Atuando como Analista de Sistemas usando softwares da <strong>Indústria 4.0</strong>
 - 📊 Executo projetos para análise de dados na linguagem Python
 - 🐧 <em>Front-End por diversão</em>
 
