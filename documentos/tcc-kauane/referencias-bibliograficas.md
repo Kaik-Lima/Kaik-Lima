@@ -30,5 +30,3 @@
 13. RUFINO, M. S. M. et al. Bioactive compounds and antioxidant capacities of 18 non-traditional tropical fruits from Brazil. *Food Chemistry*, v. 121, n. 4, p. 996–1002, 2010. DOI: 10.1016/j.foodchem.2010.01.037. Disponível em: https://doi.org/10.1016/j.foodchem.2010.01.037. Acesso em: 27 nov. 2026.
 
 14. SOUSA, M. S. B.; VIEIRA, L. M.; SILVA, M. J. M. da; LIMA, A. de. Caracterização nutricional e compostos antioxidantes em resíduos de polpas de frutas tropicais. *Ciência e Agrotecnologia*, v. 35, n. 3, p. 554–559, 2011. DOI: 10.1590/S1413-70542011000300017. Disponível em: https://doi.org/10.1590/S1413-70542011000300017. Acesso em: 27 nov. 2026.
-
-**Nota de revisão:** a entrada anterior atribuída a Santos, Lundgren e Silva (2008) não foi confirmada e foi substituída por Sousa et al. (2011). A citação no corpo do TCC deve ser atualizada de modo correspondente.
